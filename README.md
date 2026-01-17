@@ -213,6 +213,7 @@ Technical Improvements
     Icons from FlatIcon
 
     Power BI community for visualization inspiration
+    the developer YouTube chenel https://youtube.com/@the-developer-bi?si=JpHjklckcssbAv_2
 
 
 
